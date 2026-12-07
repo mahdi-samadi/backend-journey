@@ -8,7 +8,7 @@
 - [x] گام ۳: ساختارهای داده (List, Dict, Tuple, Set)
 - [x] گام ۴: حلقه‌ها (Loops)
 - [x] گام ۵: توابع (Functions)
-- [ ] گام ۶: شیءگرایی (OOP: Class, Attribute, Method)
+- [x] گام ۶: شیءگرایی (OOP: Class, Attribute, Method)
 - [ ] پروژه فاز ۱: سیستم مدیریت انبار یا کتابخانه (CLI)
 
 ## فاز ۲: وب، دیتابیس و اولین بک‌اند
